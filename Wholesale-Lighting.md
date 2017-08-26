@@ -1,0 +1,3 @@
+Wholesale Lighting Fixtures and Accessories 
+
+Peruse our business lighting items that range from LED and bright light bulbs to Industrial Lighting Fixtures. Adornments incorporate lighting parts, for example, Ballasts, Starters, Lamps, Hangers and the sky is the limit from there. [ModernPlace](https://www.modern.place/commercial-led-lighting/) offers a look at our Resources area and utilize the Energy Cost Estimator to ascertain Investment and Payback of LED substitution globules, LED tubes, fluorescent lighting and other lighting installations and light retrofits.
